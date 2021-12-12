@@ -1,7 +1,18 @@
 # Dice Rolls
 Basic explanation of dice rolls possible
 ## Order of operation
-WIP
+1. Separators / Modifiers
+    1. { }x
+    1. ( )
+1. Functions
+1. Operators
+    1. adb
+    1. a^b
+    1. a%b
+    1. a/b
+    1. a*b
+    1. a-b
+    1. a+b
 
 ## Syntax
 
