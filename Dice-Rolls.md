@@ -17,7 +17,7 @@ Makes my head hurt to think about how to filter that shit...
 |--|--|--|
 |x`>`y; x`>=`y; x`=`y; x`<=`y; x`<`y|Compares x to y and gives out 1 if the comparison is true|10`>`7 => 1|
 |{}`d`z; {}`dh`z; {}`dl`z|Drops the highest z values from the roll (or lowest in case of `dl`)|{10,7,8,5}dh2 => {7,5}|
-|xdy`r<`2|Rerolls any die **once** not fitting the comparison operator|5d20r<5 => [10,**4**,**3**,5,8]r<5 => [10,7,2,5,8]|
+|xdy`r<`2; xdy`r!<`2|Rerolls any die **once (if no ! is given)** not fitting the comparison operator|5d20r<5 => [10,**4**,**3**,5,8]r<5 => [10,7,2,5,8]|
 
 
 ### Functions
