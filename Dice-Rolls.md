@@ -8,8 +8,6 @@ WIP
 ### Separators
 |Separator|Explanation|Example|
 |--|--|--|
-|`[[`content1`]]`|Treat everything inside as a separate equation|1d20+`[[5*6]]` => 1d20+`30`|
-|`{`content1`+`content2`}`modifier1|Treat everything as a seperate roll and apply any modifiers only to the whole roll. Can be referenced by `$[[x]]`|`{`2`+`3`+`4`}`kh1 => 4|
 |`{`content1`,`content2`}`modifier1|Treat as a list of rolls, apply modifier to grouped entries|`{`2+3`,`4`}`kh1 => {5+4}kh1 => 5|
 |`(`content1`)`|Gives the equation inside a higher priority|`(`2+3`)`*4 => 5\*4 => 20|
 
