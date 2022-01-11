@@ -15,7 +15,7 @@
     services.AddSingleton<CreateViewModel<VIEWMODEL>>(s => s.GetRequiredService<VIEWMODEL>);
     ```
 1. Add creation delegate and entry for the enum value to ApocryphaViewModelFactory
-1. Add menu button for the new page in NavigationBar.xaml:
+1. MENU ONLY - Add menu button for the new page in NavigationBar.xaml:
     ```xaml
     <RadioButton
         IsChecked="{Binding CurrentViewModel, Converter={StaticResource EqualValueToParameterConverter}, ConverterParameter={x:Type viewModels:VIEWMODEL}, Mode=OneWay}"
