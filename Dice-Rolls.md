@@ -1,6 +1,7 @@
 # Dice Rolls
 Basic explanation of dice rolls possible
 ## Order of operation
+1. Tables
 1. Separators / Modifiers
     1. { }x
     1. ( )
@@ -15,6 +16,11 @@ Basic explanation of dice rolls possible
     1. a+b
 
 ## Syntax
+
+### Tables
+|Syntax|Explanation|Example|
+|--|--|--|
+|`tc`X`r`Y`[`roll`]`|generates an array length X of arrays length Y of results of the specified roll within brackets|`tc`2`r`3`[`1d2`]` => [ [1,2,2], [2,1,1] ]|
 
 ### Separators
 |Separator|Explanation|Example|
